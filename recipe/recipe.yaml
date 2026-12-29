@@ -1,17 +1,18 @@
 schema_version: 1
 
 context:
-  name: esl-psc
-  version: "2.5.1"
-  sha256: caf6d52e267fdd7a1e660c27b45016cd2ab1066092a85c608466804026032544
+  version: "2.5.5"
+  sha256: c1af8e8e141a8b4f6b29098c8d582f1e2513dc9bd9b8774d5e8eea18f1d1ad25
 
 package:
-  name: ${{ name }}
+  name: esl-psc
   version: ${{ version }}
 
 source:
   url: https://github.com/John-Allard/ESL-PSC/archive/refs/tags/v${{ version }}.tar.gz
   sha256: ${{ sha256 }}
+  patches:
+    - site-counter-license.patch
 
 build:
   number: 0

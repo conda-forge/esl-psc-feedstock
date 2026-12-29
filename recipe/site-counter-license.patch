@@ -1,0 +1,11 @@
+Use the repository license for the in-tree Rust crate so cargo-bundle-licenses
+can include its text. Remove once the release includes the manifest field.
+
+--- a/site_counter_rs/Cargo.toml
++++ b/site_counter_rs/Cargo.toml
+@@ -2,4 +2,5 @@
+ name = "site_counter_rs"
+ version = "0.1.0"
+ edition = "2021"
++license-file = "../LICENSE"
+ autobins = false
